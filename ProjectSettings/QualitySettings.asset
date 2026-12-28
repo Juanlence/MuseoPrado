@@ -58,8 +58,7 @@ QualitySettings:
     terrainBillboardStart: 50
     terrainFadeLength: 5
     terrainMaxTrees: 50
-    excludedTargetPlatforms:
-    - Standalone
+    excludedTargetPlatforms: []
   - serializedVersion: 5
     name: PC
     pixelLightCount: 2
@@ -116,9 +115,10 @@ QualitySettings:
     - Android
     - iPhone
     - tvOS
-    - WebGL
     - Nintendo Switch
     - Nintendo Switch 2
+    - WebGL
+    - Standalone
   m_TextureMipmapLimitGroupNames: []
   m_PerPlatformDefaultQuality:
     Android: 0

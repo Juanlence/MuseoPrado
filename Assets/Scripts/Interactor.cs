@@ -1,0 +1,41 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.UI;
+
+// Va en la cámara del jugador.
+// Lanza un rayo hacia delante para saber qué obra se está mirando.
+public class Interactor : MonoBehaviour
+{
+    public float distancia = 3f;   // metros a los que se puede activar una obra
+    public Image reticula;
+    private ObraActivable obraMirada;
+
+    void Update()
+    {
+        ObraActivable obra = BuscarObra();
+
+        // Solo cambia el resaltado cuando se pasa a mirar otra cosa
+        if (obra != obraMirada)
+        {
+            if (obraMirada != null) obraMirada.Resaltar(false);
+            if (obra != null) obra.Resaltar(true);
+            obraMirada = obra;
+            reticula.color = obra != null ? Color.yellow : Color.white;
+        }
+
+        if (obraMirada != null && Keyboard.current != null
+            && Keyboard.current.eKey.wasPressedThisFrame)
+        {
+            obraMirada.Alternar();
+        }
+    }
+
+    ObraActivable BuscarObra()
+    {
+        // El rayo choca con el Marco o el Lienzo; el script está en su objeto padre
+        if (Physics.Raycast(transform.position, transform.forward, out RaycastHit golpe, distancia))
+            return golpe.collider.GetComponentInParent<ObraActivable>();
+
+        return null;
+    }
+}
