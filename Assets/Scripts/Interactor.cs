@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using TMPro;
 
 // Va en la cámara del jugador.
 // Lanza un rayo hacia delante para saber qué obra se está mirando.
@@ -8,6 +9,8 @@ public class Interactor : MonoBehaviour
 {
     public float distancia = 3f;   // metros a los que se puede activar una obra
     public Image reticula;
+    public GameObject aviso;
+    public TMP_Text textoAviso;
     private ObraActivable obraMirada;
 
     void Update()
@@ -29,6 +32,9 @@ public class Interactor : MonoBehaviour
         {
             obraMirada.Alternar();
         }
+        aviso.SetActive(obraMirada != null);
+        if (obraMirada != null)
+            textoAviso.text = obraMirada.Activada ? "E: cerrar" : "E: activar";
     }
 
     ObraActivable BuscarObra()
