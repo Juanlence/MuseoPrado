@@ -11,6 +11,7 @@ public class Interactor : MonoBehaviour
     public Image reticula;
     public GameObject aviso;
     public TMP_Text textoAviso;
+    public FichaObra ficha;
     private ObraActivable obraMirada;
 
     void Update()
@@ -35,6 +36,9 @@ public class Interactor : MonoBehaviour
         aviso.SetActive(obraMirada != null);
         if (obraMirada != null)
             textoAviso.text = obraMirada.Activada ? "E: cerrar" : "E: activar";
+        
+        bool hayFicha = obraMirada != null && obraMirada.Activada;
+        ficha.Mostrar(hayFicha ? obraMirada : null);
     }
 
     ObraActivable BuscarObra()
