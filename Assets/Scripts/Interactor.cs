@@ -20,7 +20,8 @@ public class Interactor : MonoBehaviour
             if (obraMirada != null) obraMirada.Resaltar(false);
             if (obra != null) obra.Resaltar(true);
             obraMirada = obra;
-            reticula.color = obra != null ? Color.yellow : Color.white;
+            reticula.color = obra != null ? new Color(1f, 0.5f, 0f) : Color.white;
+            reticula.transform.localScale = Vector3.one * (obra != null ? 2f : 1f);
         }
 
         if (obraMirada != null && Keyboard.current != null
