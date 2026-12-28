@@ -7,7 +7,8 @@ using UnityEngine.InputSystem;
 public class PrimeraPersona : MonoBehaviour
 {
     [Header("Movimiento")]
-    public float velocidad = 3f;            // metros por segundo
+    public float velocidad = 3f;
+    public float velocidadCorrer = 6f;            // metros por segundo
     public float gravedad = -9.81f;
 
     [Header("Mirada")]
@@ -85,7 +86,9 @@ public class PrimeraPersona : MonoBehaviour
             velocidadVertical = -2f;        // lo mantiene pegado al suelo
         velocidadVertical += gravedad * Time.deltaTime;
 
-        Vector3 movimiento = direccion * velocidad + Vector3.up * velocidadVertical;
+        bool corriendo = Keyboard.current != null && Keyboard.current.leftShiftKey.isPressed;
+        float velocidadActual = corriendo ? velocidadCorrer : velocidad;
+        Vector3 movimiento = direccion * velocidadActual + Vector3.up * velocidadVertical;
         controlador.Move(movimiento * Time.deltaTime);   // Move ya resuelve los choques
     }
 }
