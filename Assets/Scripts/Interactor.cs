@@ -44,7 +44,7 @@ public class Interactor : MonoBehaviour
     ObraActivable BuscarObra()
     {
         // El rayo choca con el Marco o el Lienzo; el script está en su objeto padre
-        if (Physics.Raycast(transform.position, transform.forward, out RaycastHit golpe, distancia))
+        if (Physics.Raycast(transform.position, transform.forward, out RaycastHit golpe, distancia, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
             return golpe.collider.GetComponentInParent<ObraActivable>();
 
         return null;
