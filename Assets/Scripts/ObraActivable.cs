@@ -24,6 +24,7 @@ public class ObraActivable : MonoBehaviour
 
     // Cualquiera puede leerlo, pero solo esta clase puede cambiarlo
     public bool Activada { get; private set; }
+    public bool Visitada { get; private set; }
 
     void Start()
     {
@@ -40,6 +41,7 @@ public class ObraActivable : MonoBehaviour
     public void Alternar()
     {
         Activada = !Activada;
+        if (Activada) Visitada = true;
         foco.enabled = Activada;
         altavoz.PlayOneShot(Activada ? sonidoActivar : sonidoDesactivar);
         Debug.Log((Activada ? "Activada: " : "Desactivada: ") + titulo);

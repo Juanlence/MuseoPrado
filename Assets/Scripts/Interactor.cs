@@ -12,6 +12,7 @@ public class Interactor : MonoBehaviour
     public GameObject aviso;
     public TMP_Text textoAviso;
     public FichaObra ficha;
+    public ContadorObras contador;
     private ObraActivable obraMirada;
 
     void Update()
@@ -32,6 +33,7 @@ public class Interactor : MonoBehaviour
             && Keyboard.current.eKey.wasPressedThisFrame)
         {
             obraMirada.Alternar();
+            contador.Actualizar();
         }
         aviso.SetActive(obraMirada != null);
         if (obraMirada != null)
