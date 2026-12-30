@@ -71988,7 +71988,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "<b>Museo del Prado</b>\n\nWASD o flechas: caminar\nShift: correr\nRat\xF3n: mirar\nE: activar una obra\nH: mostrar u ocultar esta ayuda\nEsc: liberar el rat\xF3n\n\nEncuentra las ocho obras.\n<b>Haz clic para empezar</b>"
+  m_text: "<b>Museo del Prado</b>\n\nWASD o flechas: caminar\nShift: correr\nRat\xF3n: mirar\nE: activar una obra\nH: mostrar u ocultar esta ayuda\nEsc: liberar el rat\xF3n\n\nEncuentra todas las obras.\n<b>Haz clic para empezar</b>"
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
