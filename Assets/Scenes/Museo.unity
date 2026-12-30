@@ -83811,6 +83811,7 @@ GameObject:
   - component: {fileID: 1684809923}
   - component: {fileID: 1684809922}
   - component: {fileID: 1684809924}
+  - component: {fileID: 1684809925}
   m_Layer: 5
   m_Name: Minimapa
   m_TagString: Untagged
@@ -83893,6 +83894,22 @@ MonoBehaviour:
   flecha: {fileID: 148665119}
   escala: 8
   margen: 1
+--- !u!114 &1684809925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1684809920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 947518a8bf96df14d8e4f06ef0d04287, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuntosMinimapa
+  obras: {fileID: 1878988862}
+  puntoPrefab: {fileID: 2651012158386039873, guid: b9ad61ee3028cb04fb2aa8a0b2121d0c, type: 3}
+  colorPendiente: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  colorVisitada: {r: 1, g: 0.85, b: 0.1, a: 1}
 --- !u!1001 &1686618714
 PrefabInstance:
   m_ObjectHideFlags: 0
