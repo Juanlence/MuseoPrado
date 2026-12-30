@@ -7342,7 +7342,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 138, y: 132}
-  m_SizeDelta: {x: 22, y: 22}
+  m_SizeDelta: {x: 28, y: 28}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &148665120
 MonoBehaviour:
@@ -23534,6 +23534,104 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 418755342165946880, guid: ec4f92f32ddde53489a121385f913864, type: 3}
   m_PrefabInstance: {fileID: 503147285}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &508129059
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1878988862}
+    m_Modifications:
+    - target: {fileID: 1624148396221087079, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e251cdab04645124dacb305333c13266, type: 2}
+    - target: {fileID: 2220345423565019695, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_Name
+      value: Obra_AutoDeFe
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 16
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: autor
+      value: Pedro Berruguete, hacia 1493-1499
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: titulo
+      value: "Auto de fe presidido por santo Domingo de Guzm\xE1n"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: descripcion
+      value: "Santo Domingo preside un juicio de la Inquisici\xF3n. Berruguete lo pint\xF3 m\xE1s de dos siglos despu\xE9s de la muerte del santo, con ropas y costumbres de su propia \xE9poca."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109434005323869747, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_SpotAngle
+      value: 55
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+--- !u!4 &508129060 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+  m_PrefabInstance: {fileID: 508129059}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &509313716
 PrefabInstance:
@@ -45255,6 +45353,104 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 917250616}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &917411542
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1878988862}
+    m_Modifications:
+    - target: {fileID: 1624148396221087079, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d61d4b507d5a8c344a557c2cf96b63c0, type: 2}
+    - target: {fileID: 2220345423565019695, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_Name
+      value: Obra_IsabelClaraEugenia
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 39.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: autor
+      value: "Alonso S\xE1nchez Coello, 1585-1588"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: titulo
+      value: La infanta Isabel Clara Eugenia y Magdalena Ruiz
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: descripcion
+      value: "Retrato de la hija mayor de Felipe II, que apoya la mano sobre la cabeza de Magdalena Ruiz. S\xE1nchez Coello, pintor de la corte, cuida al detalle las telas y las joyas."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.29
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109434005323869747, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_SpotAngle
+      value: 55
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+--- !u!4 &917411543 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+  m_PrefabInstance: {fileID: 917411542}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &918626002
 GameObject:
   m_ObjectHideFlags: 0
@@ -48665,6 +48861,100 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2334851380148159581, guid: 9b018e37a94b05446af26c9f452a42bc, type: 3}
   m_PrefabInstance: {fileID: 991989904}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &995635573
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1878988862}
+    m_Modifications:
+    - target: {fileID: 1624148396221087079, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 77c273429491ce841a7f2594ace27f7f, type: 2}
+    - target: {fileID: 2220345423565019695, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_Name
+      value: Obra_MariaTudor
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 31.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: autor
+      value: Antonio Moro, 1554
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: titulo
+      value: "Mar\xEDa Tudor, reina de Inglaterra"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: descripcion
+      value: "Segunda esposa de Felipe II, retratada el a\xF1o de su boda. Sostiene una rosa roja, s\xEDmbolo de los Tudor, y lleva al cuello una joya que le regal\xF3 su marido."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.09
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.23
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+--- !u!4 &995635574 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+  m_PrefabInstance: {fileID: 995635573}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &995926556
 GameObject:
@@ -66141,6 +66431,100 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1314829009}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &1315136390
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1878988862}
+    m_Modifications:
+    - target: {fileID: 1624148396221087079, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 72ba272b7d146b0438c4de9416dd1248, type: 2}
+    - target: {fileID: 2220345423565019695, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_Name
+      value: Obra_ResurreccionLazaro
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 31.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: autor
+      value: Juan de Flandes, 1514-1519
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: titulo
+      value: "La resurrecci\xF3n de L\xE1zaro"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: descripcion
+      value: "L\xE1zaro se incorpora en su tumba ante Jes\xFAs. Formaba parte de un retablo de la iglesia de San L\xE1zaro, en Palencia. El pintor era flamenco, pero trabaj\xF3 en Castilla."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.78
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.24
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+--- !u!4 &1315136391 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+  m_PrefabInstance: {fileID: 1315136390}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1316535542
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -83453,7 +83837,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 30, y: 30}
-  m_SizeDelta: {x: 276, y: 264}
+  m_SizeDelta: {x: 368, y: 352}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &1684809922
 MonoBehaviour:
@@ -83507,7 +83891,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Minimapa
   jugador: {fileID: 834465040}
   flecha: {fileID: 148665119}
-  escala: 6
+  escala: 8
   margen: 1
 --- !u!1001 &1686618714
 PrefabInstance:
@@ -93492,6 +93876,11 @@ Transform:
   - {fileID: 731169252}
   - {fileID: 1949844020}
   - {fileID: 1792765232}
+  - {fileID: 508129060}
+  - {fileID: 917411543}
+  - {fileID: 995635574}
+  - {fileID: 1315136391}
+  - {fileID: 1909141649}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1879475617
@@ -94603,6 +94992,100 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 8178634568747335452, guid: b3cca13bd3943c742aedb56a42f9d15d, type: 3}
   m_PrefabInstance: {fileID: 1907458206}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1909141648
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1878988862}
+    m_Modifications:
+    - target: {fileID: 1624148396221087079, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4687c7a43adf2fe46bf12a4f7c53dc2e, type: 2}
+    - target: {fileID: 2220345423565019695, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_Name
+      value: Obra_Cambista
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 41.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: autor
+      value: Marinus van Reymerswale, 1539
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: titulo
+      value: El cambista y su mujer
+      objectReference: {fileID: 0}
+    - target: {fileID: 6268954852875000288, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: descripcion
+      value: "Una pareja cuenta y pesa monedas entre papeles y libros. El museo cree hoy que \xE9l no es un cambista, sino un recaudador de impuestos."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.97
+      objectReference: {fileID: 0}
+    - target: {fileID: 6419854855800227159, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.83
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.11
+      objectReference: {fileID: 0}
+    - target: {fileID: 6678062757025290452, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.97
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+--- !u!4 &1909141649 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5852988708469363433, guid: 39fd0425a47a12a43906a2867b0c1c0f, type: 3}
+  m_PrefabInstance: {fileID: 1909141648}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1913205253
 PrefabInstance:
