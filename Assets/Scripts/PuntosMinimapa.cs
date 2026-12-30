@@ -11,6 +11,7 @@ public class PuntosMinimapa : MonoBehaviour
 
     private ObraActivable[] lista;
     private Image[] puntos;
+    private float finParpadeo;       // momento en el que dejan de parpadear
 
     void Start()
     {
@@ -31,13 +32,25 @@ public class PuntosMinimapa : MonoBehaviour
         }
     }
 
+    public void Parpadear(float segundos)
+    {
+        finParpadeo = Time.time + segundos;
+    }
+
     void Update()
     {
+        // Sube y baja suavemente entre 0 y 1, algo más de una vez por segundo
+        bool parpadeando = Time.time < finParpadeo;
+        float pulso = parpadeando ? Mathf.PingPong(Time.time * 2.5f, 1f) : 0f;
+
         for (int i = 0; i < lista.Length; i++)
         {
             bool visitada = lista[i].Visitada;
-            puntos[i].color = visitada ? colorVisitada : colorPendiente;
-            puntos[i].transform.localScale = Vector3.one * (visitada ? 1.3f : 1f);
+            Color color = visitada ? colorVisitada : colorPendiente;
+            float tamano = visitada ? 1.3f : 1f;
+
+            puntos[i].color = Color.Lerp(color, Color.white, pulso);
+            puntos[i].transform.localScale = Vector3.one * (tamano + 0.7f * pulso);
         }
     }
 }
